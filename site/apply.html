@@ -338,103 +338,103 @@ in or serving the ministry are expected to abide by this statement.
 </fieldset>
 <fieldset id="ack"><legend>Step 2: Resident Acknowledgement and Consent</legend>
 <p>I have read the Project 5:17 Ministry Overview, House Rules, and Statement of Faith. I understand what is expected of me if I live at Project 5:17, and I am willing to comply with these expectations. I understand that:</p>
-<div class="opts" style="flex-direction:column;align-items:stretch"><label><input type="checkbox" name="ack_1" value="Agreed" required> Program dues are $500 per month, and the first month is due on arrival unless the director approves otherwise.</label><label><input type="checkbox" name="ack_2" value="Agreed" required> Residence in the home is part of a ministry program and is not a rental tenancy.</label><label><input type="checkbox" name="ack_3" value="Agreed" required> I may be dismissed at any time for violating these expectations, and the ministry may share information about my progress and any violations with my parole or probation officer, if I have one.</label><label><input type="checkbox" name="ack_4" value="Agreed" required> I consent to random drug and alcohol testing and to inspection of my belongings.</label><label><input type="checkbox" name="ack_5" value="Agreed" required> If I have a smartphone, I will share my location with the director through Google Maps while I live in the home.</label>
-<label><input type="checkbox" name="ack_agree" value="Agreed" required> <b>I have read, understand, and agree to the house rules and guidelines.</b></label></div>
-<div class="cols"><label>Applicant's full name as signature<input type="text" name="ack_signature" required></label><label>Date<input type="date" name="ack_date" required></label></div>
+<div class="opts" style="flex-direction:column;align-items:stretch"><label><input type="checkbox" name="Ack - program dues" value="Agreed" required> Program dues are $500 per month, and the first month is due on arrival unless the director approves otherwise.</label><label><input type="checkbox" name="Ack - not a rental tenancy" value="Agreed" required> Residence in the home is part of a ministry program and is not a rental tenancy.</label><label><input type="checkbox" name="Ack - dismissal and PO contact" value="Agreed" required> I may be dismissed at any time for violating these expectations, and the ministry may share information about my progress and any violations with my parole or probation officer, if I have one.</label><label><input type="checkbox" name="Ack - drug testing and inspection" value="Agreed" required> I consent to random drug and alcohol testing and to inspection of my belongings.</label><label><input type="checkbox" name="Ack - location sharing" value="Agreed" required> If I have a smartphone, I will share my location with the director through Google Maps while I live in the home.</label>
+<label><input type="checkbox" name="Agrees to house rules" value="Agreed" required> <b>I have read, understand, and agree to the house rules and guidelines.</b></label></div>
+<div class="cols"><label>Applicant's full name as signature<input type="text" name="Acknowledgement signed by" required></label><label>Date<input type="date" name="Acknowledgement date" required></label></div>
 <button type="button" class="btn" id="continue">Continue to the application</button>
 <p class="formnote" id="ackmsg" role="status"></p>
 </fieldset>
 <div id="app-steps">
 <h2 style="margin:8px 0 18px">Step 3: The application</h2>
 <fieldset><legend>Who is filling this out?</legend>
-<p class="q">I am…</p><div class="opts" role="radiogroup"><label><input type="radio" name="filled_by" value="The applicant" required> The applicant</label><label><input type="radio" name="filled_by" value="A counselor or officer helping him"> A counselor or officer helping him</label><label><input type="radio" name="filled_by" value="A family member or friend helping him"> A family member or friend helping him</label></div>
-<div data-show="filled_by=A counselor or officer helping him"><div class="cols"><label>Your name<input type="text" name="helper_name"></label><label>Your phone or email<input type="text" name="helper_contact"></label></div></div>
-<div data-show="filled_by=A family member or friend helping him"><div class="cols"><label>Your name<input type="text" name="helper_name_family"></label><label>Your phone or email<input type="text" name="helper_contact_family"></label></div></div>
+<p class="q">I am…</p><div class="opts" role="radiogroup"><label><input type="radio" name="Filled out by" value="The applicant" required> The applicant</label><label><input type="radio" name="Filled out by" value="A counselor or officer helping him"> A counselor or officer helping him</label><label><input type="radio" name="Filled out by" value="A family member or friend helping him"> A family member or friend helping him</label></div>
+<div data-show="Filled out by=A counselor or officer helping him"><div class="cols"><label>Your name<input type="text" name="Helper name"></label><label>Your phone or email<input type="text" name="Helper contact"></label></div></div>
+<div data-show="Filled out by=A family member or friend helping him"><div class="cols"><label>Your name<input type="text" name="Family helper name"></label><label>Your phone or email<input type="text" name="Family helper contact"></label></div></div>
 </fieldset>
 
 <fieldset><legend>1. Applicant information</legend>
-<label>Full name (first, middle, last)<input type="text" name="full_name" required></label>
-<div class="cols"><label>Other names used<input type="text" name="other_names"></label><label>Date of birth<input type="date" name="dob" required></label></div>
-<div class="cols"><label>Iowa DOC number (if any)<input type="text" name="doc_number"></label><label>Current facility or location<input type="text" name="current_location"></label></div>
-<div class="cols"><label>Expected release or available date<input type="date" name="release_date"></label><label>Phone or email to reach you or your counselor<input type="text" name="contact" required></label></div>
-<p class="q">Do you have a state-issued photo ID?</p><div class="opts" role="radiogroup"><label><input type="radio" name="photo_id" value="Yes"> Yes</label><label><input type="radio" name="photo_id" value="No"> No</label></div>
-<p class="q">Do you have a driver's license?</p><div class="opts" role="radiogroup"><label><input type="radio" name="drivers_license" value="Yes"> Yes</label><label><input type="radio" name="drivers_license" value="No"> No</label></div>
-<div data-show="drivers_license=Yes"><p class="q">Is it suspended or revoked?</p><div class="opts" role="radiogroup"><label><input type="radio" name="license_suspended" value="Yes"> Yes</label><label><input type="radio" name="license_suspended" value="No"> No</label></div></div>
-<p class="q">Marital status</p><div class="opts" role="radiogroup"><label><input type="radio" name="marital" value="Single"> Single</label><label><input type="radio" name="marital" value="Married"> Married</label><label><input type="radio" name="marital" value="Divorced"> Divorced</label><label><input type="radio" name="marital" value="Separated"> Separated</label><label><input type="radio" name="marital" value="Widowed"> Widowed</label></div>
-<p class="q">Do you have children?</p><div class="opts" role="radiogroup"><label><input type="radio" name="children" value="Yes"> Yes</label><label><input type="radio" name="children" value="No"> No</label></div>
-<div data-show="children=Yes"><label>How many, and what ages?<input type="text" name="children_ages"></label></div>
-<p class="q">Do you pay child support?</p><div class="opts" role="radiogroup"><label><input type="radio" name="child_support" value="Yes"> Yes</label><label><input type="radio" name="child_support" value="No"> No</label></div>
-<div data-show="child_support=Yes"><label>How will you keep up with it while in the program?<input type="text" name="child_support_plan"></label></div>
-<label>How do you get along with your family?<textarea name="family"></textarea></label>
+<label>Full name (first, middle, last)<input type="text" name="Full name" required></label>
+<div class="cols"><label>Other names used<input type="text" name="Other names"></label><label>Date of birth<input type="date" name="Date of birth" required></label></div>
+<div class="cols"><label>Iowa DOC number (if any)<input type="text" name="Iowa DOC number"></label><label>Current facility or location<input type="text" name="Current location"></label></div>
+<div class="cols"><label>Expected release or available date<input type="date" name="Release date"></label><label>Phone or email to reach you or your counselor<input type="text" name="Best contact" required></label></div>
+<p class="q">Do you have a state-issued photo ID?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Has photo ID" value="Yes"> Yes</label><label><input type="radio" name="Has photo ID" value="No"> No</label></div>
+<p class="q">Do you have a driver's license?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Has drivers license" value="Yes"> Yes</label><label><input type="radio" name="Has drivers license" value="No"> No</label></div>
+<div data-show="Has drivers license=Yes"><p class="q">Is it suspended or revoked?</p><div class="opts" role="radiogroup"><label><input type="radio" name="License suspended" value="Yes"> Yes</label><label><input type="radio" name="License suspended" value="No"> No</label></div></div>
+<p class="q">Marital status</p><div class="opts" role="radiogroup"><label><input type="radio" name="Marital status" value="Single"> Single</label><label><input type="radio" name="Marital status" value="Married"> Married</label><label><input type="radio" name="Marital status" value="Divorced"> Divorced</label><label><input type="radio" name="Marital status" value="Separated"> Separated</label><label><input type="radio" name="Marital status" value="Widowed"> Widowed</label></div>
+<p class="q">Do you have children?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Has children" value="Yes"> Yes</label><label><input type="radio" name="Has children" value="No"> No</label></div>
+<div data-show="Has children=Yes"><label>How many, and what ages?<input type="text" name="Children and ages"></label></div>
+<p class="q">Do you pay child support?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Pays child support" value="Yes"> Yes</label><label><input type="radio" name="Pays child support" value="No"> No</label></div>
+<div data-show="Pays child support=Yes"><label>How will you keep up with it while in the program?<input type="text" name="Child support plan"></label></div>
+<label>How do you get along with your family?<textarea name="Family relationships"></textarea></label>
 </fieldset>
 
 <fieldset><legend>2. Supervision and legal status</legend>
-<p class="q">Current status</p><div class="opts" role="radiogroup"><label><input type="radio" name="supervision" value="Parole"> Parole</label><label><input type="radio" name="supervision" value="Probation"> Probation</label><label><input type="radio" name="supervision" value="Work release"> Work release</label><label><input type="radio" name="supervision" value="None"> None</label><label><input type="radio" name="supervision" value="Other"> Other</label></div>
-<div class="cols"><label>County or district of supervision<input type="text" name="county"></label><label>Parole or probation officer (name and phone)<input type="text" name="po"></label></div>
-<label>Prison counselor or case manager (name, facility, phone, email)<input type="text" name="counselor"></label>
-<p class="q">Do you have any pending charges or open court cases?</p><div class="opts" role="radiogroup"><label><input type="radio" name="pending_charges" value="Yes"> Yes</label><label><input type="radio" name="pending_charges" value="No"> No</label></div>
-<div data-show="pending_charges=Yes"><label>County, charge, and court date<input type="text" name="pending_details"></label></div>
-<label>Criminal history<span class="hint">List your convictions, starting with the most recent. Include the charge, the county or state, and the year.</span><textarea name="criminal_history" required></textarea></label>
-<p class="q">Have you ever been convicted of a sexual offense?</p><div class="opts" role="radiogroup"><label><input type="radio" name="sex_offense" value="Yes" required> Yes</label><label><input type="radio" name="sex_offense" value="No"> No</label></div>
-<p class="q">Are you required to register as a sex offender?</p><div class="opts" role="radiogroup"><label><input type="radio" name="sex_registry" value="Yes" required> Yes</label><label><input type="radio" name="sex_registry" value="No"> No</label></div>
-<p class="q">Have you ever been convicted of a violent offense (assault, robbery, weapons, domestic abuse, etc.)?</p><div class="opts" role="radiogroup"><label><input type="radio" name="violent_offense" value="Yes" required> Yes</label><label><input type="radio" name="violent_offense" value="No"> No</label></div>
-<label>If you answered yes to any of the above, please explain<textarea name="legal_explain"></textarea></label>
+<p class="q">Current status</p><div class="opts" role="radiogroup"><label><input type="radio" name="Supervision" value="Parole"> Parole</label><label><input type="radio" name="Supervision" value="Probation"> Probation</label><label><input type="radio" name="Supervision" value="Work release"> Work release</label><label><input type="radio" name="Supervision" value="None"> None</label><label><input type="radio" name="Supervision" value="Other"> Other</label></div>
+<div class="cols"><label>County or district of supervision<input type="text" name="Supervision county"></label><label>Parole or probation officer (name and phone)<input type="text" name="Parole or probation officer"></label></div>
+<label>Prison counselor or case manager (name, facility, phone, email)<input type="text" name="Prison counselor or case manager"></label>
+<p class="q">Do you have any pending charges or open court cases?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Pending charges" value="Yes"> Yes</label><label><input type="radio" name="Pending charges" value="No"> No</label></div>
+<div data-show="Pending charges=Yes"><label>County, charge, and court date<input type="text" name="Pending charge details"></label></div>
+<label>Criminal history<span class="hint">List your convictions, starting with the most recent. Include the charge, the county or state, and the year.</span><textarea name="Criminal history" required></textarea></label>
+<p class="q">Have you ever been convicted of a sexual offense?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Sexual offense conviction" value="Yes" required> Yes</label><label><input type="radio" name="Sexual offense conviction" value="No"> No</label></div>
+<p class="q">Are you required to register as a sex offender?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Must register as sex offender" value="Yes" required> Yes</label><label><input type="radio" name="Must register as sex offender" value="No"> No</label></div>
+<p class="q">Have you ever been convicted of a violent offense (assault, robbery, weapons, domestic abuse, etc.)?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Violent offense conviction" value="Yes" required> Yes</label><label><input type="radio" name="Violent offense conviction" value="No"> No</label></div>
+<label>If you answered yes to any of the above, please explain<textarea name="Legal explanation"></textarea></label>
 </fieldset>
 
 <fieldset><legend>3. Spiritual background</legend>
-<p class="q">Do you believe you are saved?</p><div class="opts" role="radiogroup"><label><input type="radio" name="saved" value="Yes"> Yes</label><label><input type="radio" name="saved" value="No"> No</label><label><input type="radio" name="saved" value="Unsure"> Unsure</label></div>
-<label>Describe your conversion or testimony<textarea name="testimony"></textarea></label>
-<label>Describe your present relationship with God<textarea name="relationship_god"></textarea></label>
-<label>Do you attend church or a Bible study now? Where?<input type="text" name="church_now"></label>
-<label>Why do you want to be part of Project 5:17?<textarea name="why" required></textarea></label>
-<label>What do you hope to gain while you are here?<textarea name="hope"></textarea></label>
-<p class="q">Have you read the Statement of Faith, and are you willing to attend church and Bible study as required?</p><div class="opts" role="radiogroup"><label><input type="radio" name="faith_agree" value="Yes" required> Yes</label><label><input type="radio" name="faith_agree" value="No"> No</label></div>
+<p class="q">Do you believe you are saved?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Believes he is saved" value="Yes"> Yes</label><label><input type="radio" name="Believes he is saved" value="No"> No</label><label><input type="radio" name="Believes he is saved" value="Unsure"> Unsure</label></div>
+<label>Describe your conversion or testimony<textarea name="Testimony"></textarea></label>
+<label>Describe your present relationship with God<textarea name="Relationship with God"></textarea></label>
+<label>Do you attend church or a Bible study now? Where?<input type="text" name="Current church"></label>
+<label>Why do you want to be part of Project 5:17?<textarea name="Why Project 517" required></textarea></label>
+<label>What do you hope to gain while you are here?<textarea name="Hopes to gain"></textarea></label>
+<p class="q">Have you read the Statement of Faith, and are you willing to attend church and Bible study as required?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Will attend church and Bible study" value="Yes" required> Yes</label><label><input type="radio" name="Will attend church and Bible study" value="No"> No</label></div>
 </fieldset>
 
 <fieldset><legend>4. Education and work</legend>
-<p class="q">Do you have a high school diploma or GED?</p><div class="opts" role="radiogroup"><label><input type="radio" name="diploma" value="Yes"> Yes</label><label><input type="radio" name="diploma" value="No"> No</label></div>
-<div data-show="diploma=No"><p class="q">Would you like to work toward your GED?</p><div class="opts" role="radiogroup"><label><input type="radio" name="want_ged" value="Yes"> Yes</label><label><input type="radio" name="want_ged" value="No"> No</label></div></div>
-<label>Trade skills, licenses, or certifications<input type="text" name="skills"></label>
-<label>Jobs you have held (most recent first)<textarea name="jobs"></textarea></label>
-<p class="q">Do you have a job lined up in Le Mars?</p><div class="opts" role="radiogroup"><label><input type="radio" name="job_lined_up" value="Yes"> Yes</label><label><input type="radio" name="job_lined_up" value="No"> No</label></div>
-<div data-show="job_lined_up=Yes"><label>Where?<input type="text" name="job_where"></label></div>
+<p class="q">Do you have a high school diploma or GED?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Diploma or GED" value="Yes"> Yes</label><label><input type="radio" name="Diploma or GED" value="No"> No</label></div>
+<div data-show="Diploma or GED=No"><p class="q">Would you like to work toward your GED?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Wants GED" value="Yes"> Yes</label><label><input type="radio" name="Wants GED" value="No"> No</label></div></div>
+<label>Trade skills, licenses, or certifications<input type="text" name="Skills and certifications"></label>
+<label>Jobs you have held (most recent first)<textarea name="Work history"></textarea></label>
+<p class="q">Do you have a job lined up in Le Mars?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Job lined up" value="Yes"> Yes</label><label><input type="radio" name="Job lined up" value="No"> No</label></div>
+<div data-show="Job lined up=Yes"><label>Where?<input type="text" name="Job location"></label></div>
 </fieldset>
 
 <fieldset><legend>5. Health</legend>
-<p class="q">Are you taking any prescribed medications?</p><div class="opts" role="radiogroup"><label><input type="radio" name="meds" value="Yes"> Yes</label><label><input type="radio" name="meds" value="No"> No</label></div>
-<div data-show="meds=Yes"><label>List each medication, the dose, and what it treats<span class="hint">All medications must be approved before arrival and will be kept locked.</span><textarea name="meds_list"></textarea></label></div>
-<p class="q">Have you been diagnosed with or treated for any mental health condition?</p><div class="opts" role="radiogroup"><label><input type="radio" name="mental_health" value="Yes"> Yes</label><label><input type="radio" name="mental_health" value="No"> No</label></div>
-<div data-show="mental_health=Yes"><label>Please describe (this does not automatically disqualify you)<textarea name="mental_health_details"></textarea></label></div>
-<label>Any physical limitations or medical needs we should know about?<input type="text" name="physical"></label>
+<p class="q">Are you taking any prescribed medications?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Prescribed medications" value="Yes"> Yes</label><label><input type="radio" name="Prescribed medications" value="No"> No</label></div>
+<div data-show="Prescribed medications=Yes"><label>List each medication, the dose, and what it treats<span class="hint">All medications must be approved before arrival and will be kept locked.</span><textarea name="Medication list"></textarea></label></div>
+<p class="q">Have you been diagnosed with or treated for any mental health condition?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Mental health history" value="Yes"> Yes</label><label><input type="radio" name="Mental health history" value="No"> No</label></div>
+<div data-show="Mental health history=Yes"><label>Please describe (this does not automatically disqualify you)<textarea name="Mental health details"></textarea></label></div>
+<label>Any physical limitations or medical needs we should know about?<input type="text" name="Physical or medical needs"></label>
 </fieldset>
 
 <fieldset><legend>6. Alcohol, drugs, and addiction</legend>
-<p class="q">Which have you struggled with? (check all that apply)</p><div class="opts"><label><input type="checkbox" name="struggles" value="Alcohol"> Alcohol</label><label><input type="checkbox" name="struggles" value="Drugs"> Drugs</label><label><input type="checkbox" name="struggles" value="Gambling"> Gambling</label><label><input type="checkbox" name="struggles" value="Pornography / sexual"> Pornography / sexual</label><label><input type="checkbox" name="struggles" value="Other"> Other</label><label><input type="checkbox" name="struggles" value="None"> None</label></div>
-<label>Drugs of choice and date of last use<input type="text" name="drug_of_choice"></label>
-<label>Treatment or recovery programs completed (name and year)<textarea name="treatment"></textarea></label>
+<p class="q">Which have you struggled with? (check all that apply)</p><div class="opts"><label><input type="checkbox" name="Has struggled with" value="Alcohol"> Alcohol</label><label><input type="checkbox" name="Has struggled with" value="Drugs"> Drugs</label><label><input type="checkbox" name="Has struggled with" value="Gambling"> Gambling</label><label><input type="checkbox" name="Has struggled with" value="Pornography / sexual"> Pornography / sexual</label><label><input type="checkbox" name="Has struggled with" value="Other"> Other</label><label><input type="checkbox" name="Has struggled with" value="None"> None</label></div>
+<label>Drugs of choice and date of last use<input type="text" name="Drug of choice and last use"></label>
+<label>Treatment or recovery programs completed (name and year)<textarea name="Treatment programs"></textarea></label>
 </fieldset>
 
 <fieldset><legend>7. Program dues</legend>
 <p>Program dues are $500 per month ($115 weekly or $230 every two weeks). We ask that the first month ($500) be paid on arrival; this may be adjusted case by case.</p>
-<p class="q">How will the first month be covered?</p><div class="opts" role="radiogroup"><label><input type="radio" name="first_month" value="Savings"> Savings</label><label><input type="radio" name="first_month" value="Family"> Family</label><label><input type="radio" name="first_month" value="Church / sponsor"> Church / sponsor</label><label><input type="radio" name="first_month" value="Not sure yet"> Not sure yet</label></div>
-<label>Sponsor name and phone (if any)<input type="text" name="sponsor"></label>
+<p class="q">How will the first month be covered?</p><div class="opts" role="radiogroup"><label><input type="radio" name="First month dues covered by" value="Savings"> Savings</label><label><input type="radio" name="First month dues covered by" value="Family"> Family</label><label><input type="radio" name="First month dues covered by" value="Church / sponsor"> Church / sponsor</label><label><input type="radio" name="First month dues covered by" value="Not sure yet"> Not sure yet</label></div>
+<label>Sponsor name and phone (if any)<input type="text" name="Sponsor"></label>
 </fieldset>
 
 <fieldset><legend>8. Emergency contact</legend>
-<div class="cols"><label>Name and relationship<input type="text" name="ec_name" required></label><label>Phone<input type="tel" name="ec_phone" required></label></div>
-<label>Address<input type="text" name="ec_address"></label>
-<p class="q">May we share information with this person if needed?</p><div class="opts" role="radiogroup"><label><input type="radio" name="ec_share" value="Yes"> Yes</label><label><input type="radio" name="ec_share" value="No"> No</label></div>
+<div class="cols"><label>Name and relationship<input type="text" name="Emergency contact" required></label><label>Phone<input type="tel" name="Emergency contact phone" required></label></div>
+<label>Address<input type="text" name="Emergency contact address"></label>
+<p class="q">May we share information with this person if needed?</p><div class="opts" role="radiogroup"><label><input type="radio" name="May share info with emergency contact" value="Yes"> Yes</label><label><input type="radio" name="May share info with emergency contact" value="No"> No</label></div>
 </fieldset>
 
 <fieldset><legend>9. Certification and release</legend>
 <p class="q">By submitting, I certify that:</p>
 <div class="opts" style="flex-direction:column">
-<label><input type="checkbox" name="cert_honest" value="Yes" required> I have answered every question honestly and completely.</label>
-<label><input type="checkbox" name="cert_read" value="Yes" required> I have read the Ministry Overview, House Rules, and Statement of Faith, understand them, and am willing to follow them.</label>
-<label><input type="checkbox" name="cert_release" value="Yes" required> I authorize The Jesus Way to run a background check and to speak with my parole or probation officer and prison counselor (if any) about my application and, if accepted, my progress in the program.</label>
-<label><input type="checkbox" name="cert_false" value="Yes" required> I understand that false or missing information may result in my application being denied or my dismissal from the program.</label>
+<label><input type="checkbox" name="Certifies answers are honest" value="Yes" required> I have answered every question honestly and completely.</label>
+<label><input type="checkbox" name="Certifies read the house rules" value="Yes" required> I have read the Ministry Overview, House Rules, and Statement of Faith, understand them, and am willing to follow them.</label>
+<label><input type="checkbox" name="Authorizes background check and contact" value="Yes" required> I authorize The Jesus Way to run a background check and to speak with my parole or probation officer and prison counselor (if any) about my application and, if accepted, my progress in the program.</label>
+<label><input type="checkbox" name="Understands false info policy" value="Yes" required> I understand that false or missing information may result in my application being denied or my dismissal from the program.</label>
 </div>
-<div class="cols"><label>Applicant's full name as signature<input type="text" name="signature" required></label><label>Date<input type="date" name="sign_date" required></label></div>
+<div class="cols"><label>Applicant's full name as signature<input type="text" name="Application signed by" required></label><label>Date<input type="date" name="Application date" required></label></div>
 </fieldset>
 <button class="btn" type="submit">Submit application</button>
 <p class="formnote">After you submit, the director will contact you or your counselor. Questions? Call 712-305-5831.</p>

@@ -664,6 +664,17 @@ PAGES["404.html"] = ("Page not found | The Jesus Way Ministries", "Page not foun
 pagehead("", "Page not found", "That page doesn't exist, but the way home is easy to find.") + WAVE +
 """<section class="band"><div class="wrap"><a class="btn" href="index.html">Go to the home page</a></div></section>""")
 
+FIELD_NAMES = {'referrer_name': 'Referrer name', 'referrer_role': 'Referrer role', 'referrer_org': 'Referrer facility or office', 'referrer_phone': 'Referrer phone', 'referrer_email': 'Referrer email', 'client_name': 'Name of man referred', 'client_doc': 'Iowa DOC number', 'client_location': 'Current location', 'client_release': 'Expected release', 'client_status': 'Supervision', 'client_sex_or_violent': 'Sex offense or violent charges', 'client_program': 'Best fit', 'client_notes': 'Notes', 'applicant_name': 'Applicant name', 'sender_name': 'Sent by', 'sender_email': 'Sender email', 'sender_phone': 'Sender phone', 'packet_file': 'Completed packet', 'more_pages_1': 'More pages 1', 'more_pages_2': 'More pages 2', 'ack_1': 'Ack - program dues', 'ack_2': 'Ack - not a rental tenancy', 'ack_3': 'Ack - dismissal and PO contact', 'ack_4': 'Ack - drug testing and inspection', 'ack_5': 'Ack - location sharing', 'ack_agree': 'Agrees to house rules', 'ack_signature': 'Acknowledgement signed by', 'ack_date': 'Acknowledgement date', 'filled_by': 'Filled out by', 'helper_name': 'Helper name', 'helper_contact': 'Helper contact', 'helper_name_family': 'Family helper name', 'helper_contact_family': 'Family helper contact', 'full_name': 'Full name', 'other_names': 'Other names', 'dob': 'Date of birth', 'doc_number': 'Iowa DOC number', 'current_location': 'Current location', 'release_date': 'Release date', 'contact': 'Best contact', 'photo_id': 'Has photo ID', 'drivers_license': 'Has drivers license', 'license_suspended': 'License suspended', 'marital': 'Marital status', 'children': 'Has children', 'children_ages': 'Children and ages', 'child_support': 'Pays child support', 'child_support_plan': 'Child support plan', 'family': 'Family relationships', 'supervision': 'Supervision', 'county': 'Supervision county', 'po': 'Parole or probation officer', 'counselor': 'Prison counselor or case manager', 'pending_charges': 'Pending charges', 'pending_details': 'Pending charge details', 'criminal_history': 'Criminal history', 'sex_offense': 'Sexual offense conviction', 'sex_registry': 'Must register as sex offender', 'violent_offense': 'Violent offense conviction', 'legal_explain': 'Legal explanation', 'saved': 'Believes he is saved', 'testimony': 'Testimony', 'relationship_god': 'Relationship with God', 'church_now': 'Current church', 'why': 'Why Project 517', 'hope': 'Hopes to gain', 'faith_agree': 'Will attend church and Bible study', 'diploma': 'Diploma or GED', 'want_ged': 'Wants GED', 'skills': 'Skills and certifications', 'jobs': 'Work history', 'job_lined_up': 'Job lined up', 'job_where': 'Job location', 'meds': 'Prescribed medications', 'meds_list': 'Medication list', 'mental_health': 'Mental health history', 'mental_health_details': 'Mental health details', 'physical': 'Physical or medical needs', 'struggles': 'Has struggled with', 'drug_of_choice': 'Drug of choice and last use', 'treatment': 'Treatment programs', 'first_month': 'First month dues covered by', 'sponsor': 'Sponsor', 'ec_name': 'Emergency contact', 'ec_phone': 'Emergency contact phone', 'ec_address': 'Emergency contact address', 'ec_share': 'May share info with emergency contact', 'cert_honest': 'Certifies answers are honest', 'cert_read': 'Certifies read the house rules', 'cert_release': 'Authorizes background check and contact', 'cert_false': 'Understands false info policy', 'signature': 'Application signed by', 'sign_date': 'Application date', 'name': 'Name', 'email': 'Email', 'phone': 'Phone', 'topic': 'Interested in', 'message': 'Message'}
+
+def rename_fields(page):
+    import re
+    def sub(m):
+        k=m.group(2)
+        return m.group(1)+FIELD_NAMES.get(k,k)+m.group(3)
+    page=re.sub(r'(<(?:input|textarea|select)[^>]*? name=")([^"]+)(")',sub,page)
+    page=re.sub(r'(data-show=")([^="]+)(=)',sub,page)
+    return page
+
 def build():
     if os.path.isdir(OUT):
         for f in os.listdir(OUT):
@@ -679,6 +690,7 @@ def build():
                 .replace("{{NAV}}", nav).replace("{{CTA_CUR}}", ' aria-current="page"' if fname in ("referrals.html", "apply.html") else "")
                 + body + FOOT.replace("{{PHONE}}", PHONE).replace("{{PHONE_LINK}}", PHONE_LINK)
                 .replace("{{EMAIL}}", EMAIL).replace("{{MAIL}}", MAIL_ADDRESS).replace("{{YEAR}}", YEAR))
+        page = rename_fields(page)
         with open(os.path.join(OUT, fname), "w", encoding="utf-8") as fh:
             fh.write(page)
     print("built", len(PAGES), "pages into", os.path.normpath(OUT))

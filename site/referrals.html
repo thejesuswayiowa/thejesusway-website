@@ -61,17 +61,17 @@
 <p class="lead">Two minutes. Tell us about the man and we will follow up with you.</p>
 <form class="f" name="referral" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="company"><input type="hidden" name="form-name" value="referral"><p class="hidden"><label>Leave this empty: <input name="company"></label></p>
 <fieldset><legend>About you</legend>
-<div class="cols"><label>Your name<input type="text" name="referrer_name" required></label><label>Your role<span class="hint">e.g. prison counselor, PO, case manager</span><input type="text" name="referrer_role"></label></div>
-<div class="cols"><label>Facility or office<input type="text" name="referrer_org"></label><label>Phone<input type="tel" name="referrer_phone"></label></div>
-<label>Email<input type="email" name="referrer_email" required></label>
+<div class="cols"><label>Your name<input type="text" name="Referrer name" required></label><label>Your role<span class="hint">e.g. prison counselor, PO, case manager</span><input type="text" name="Referrer role"></label></div>
+<div class="cols"><label>Facility or office<input type="text" name="Referrer facility or office"></label><label>Phone<input type="tel" name="Referrer phone"></label></div>
+<label>Email<input type="email" name="Referrer email" required></label>
 </fieldset>
 <fieldset><legend>About the man you're referring</legend>
-<div class="cols"><label>Full name<input type="text" name="client_name" required></label><label>Iowa DOC number (if any)<input type="text" name="client_doc"></label></div>
-<div class="cols"><label>Current facility or location<input type="text" name="client_location"></label><label>Expected release date<input type="date" name="client_release"></label></div>
-<p class="q">Supervision</p><div class="opts" role="radiogroup"><label><input type="radio" name="client_status" value="Parole"> Parole</label><label><input type="radio" name="client_status" value="Probation"> Probation</label><label><input type="radio" name="client_status" value="Work release"> Work release</label><label><input type="radio" name="client_status" value="None"> None</label><label><input type="radio" name="client_status" value="Other / not sure"> Other / not sure</label></div>
-<p class="q">Does he have any sex offense or violent charges?</p><div class="opts" role="radiogroup"><label><input type="radio" name="client_sex_or_violent" value="No" required> No</label><label><input type="radio" name="client_sex_or_violent" value="Yes"> Yes</label><label><input type="radio" name="client_sex_or_violent" value="Not sure"> Not sure</label></div>
-<p class="q">Which home would fit best?</p><div class="opts" role="radiogroup"><label><input type="radio" name="client_program" value="Project 5:17 (church-based)"> Project 5:17 (church-based)</label><label><input type="radio" name="client_program" value="Harbor House (when open)"> Harbor House (when open)</label><label><input type="radio" name="client_program" value="Not sure"> Not sure</label></div>
-<label>Anything else we should know?<textarea name="client_notes"></textarea></label>
+<div class="cols"><label>Full name<input type="text" name="Name of man referred" required></label><label>Iowa DOC number (if any)<input type="text" name="Iowa DOC number"></label></div>
+<div class="cols"><label>Current facility or location<input type="text" name="Current location"></label><label>Expected release date<input type="date" name="Expected release"></label></div>
+<p class="q">Supervision</p><div class="opts" role="radiogroup"><label><input type="radio" name="Supervision" value="Parole"> Parole</label><label><input type="radio" name="Supervision" value="Probation"> Probation</label><label><input type="radio" name="Supervision" value="Work release"> Work release</label><label><input type="radio" name="Supervision" value="None"> None</label><label><input type="radio" name="Supervision" value="Other / not sure"> Other / not sure</label></div>
+<p class="q">Does he have any sex offense or violent charges?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Sex offense or violent charges" value="No" required> No</label><label><input type="radio" name="Sex offense or violent charges" value="Yes"> Yes</label><label><input type="radio" name="Sex offense or violent charges" value="Not sure"> Not sure</label></div>
+<p class="q">Which home would fit best?</p><div class="opts" role="radiogroup"><label><input type="radio" name="Best fit" value="Project 5:17 (church-based)"> Project 5:17 (church-based)</label><label><input type="radio" name="Best fit" value="Harbor House (when open)"> Harbor House (when open)</label><label><input type="radio" name="Best fit" value="Not sure"> Not sure</label></div>
+<label>Anything else we should know?<textarea name="Notes"></textarea></label>
 </fieldset>
 <button class="btn" type="submit">Send referral</button>
 </form>
@@ -82,11 +82,11 @@
 <p class="lead">Already filled out the packet on paper or in the PDF? Send it here instead of email. Please include the signed acknowledgement page.</p>
 <form class="f" name="application-upload" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="company" enctype="multipart/form-data"><input type="hidden" name="form-name" value="application-upload"><p class="hidden"><label>Leave this empty: <input name="company"></label></p>
 <fieldset><legend>Upload</legend>
-<div class="cols"><label>Applicant's full name<input type="text" name="applicant_name" required></label><label>Your name (if not the applicant)<input type="text" name="sender_name"></label></div>
-<div class="cols"><label>Your email<input type="email" name="sender_email" required></label><label>Your phone<input type="tel" name="sender_phone"></label></div>
-<label>Completed packet<span class="hint">The PDF, or photos of the pages, including the signed acknowledgement page. Up to 8 MB total.</span><input type="file" name="packet_file" accept=".pdf,image/*" required style="margin-top:8px"></label>
-<label>More pages (optional)<input type="file" name="more_pages_1" accept=".pdf,image/*" style="margin-top:8px"></label>
-<label>More pages (optional)<input type="file" name="more_pages_2" accept=".pdf,image/*" style="margin-top:8px"></label>
+<div class="cols"><label>Applicant's full name<input type="text" name="Applicant name" required></label><label>Your name (if not the applicant)<input type="text" name="Sent by"></label></div>
+<div class="cols"><label>Your email<input type="email" name="Sender email" required></label><label>Your phone<input type="tel" name="Sender phone"></label></div>
+<label>Completed packet<span class="hint">The PDF, or photos of the pages, including the signed acknowledgement page. Up to 8 MB total.</span><input type="file" name="Completed packet" accept=".pdf,image/*" required style="margin-top:8px"></label>
+<label>More pages (optional)<input type="file" name="More pages 1" accept=".pdf,image/*" style="margin-top:8px"></label>
+<label>More pages (optional)<input type="file" name="More pages 2" accept=".pdf,image/*" style="margin-top:8px"></label>
 </fieldset>
 <button class="btn" type="submit">Upload</button>
 <p class="formnote">Files are sent over a secure connection and are seen only by the ministry director.</p>
