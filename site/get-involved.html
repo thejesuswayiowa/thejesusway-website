@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Involved | The Jesus Way Ministries</title>
+<meta name="description" content="Pray, give, volunteer, or hire. Ways to support The Jesus Way Ministries.">
+<link rel="icon" href="assets/favicon.png">
+<meta property="og:title" content="Get Involved | The Jesus Way Ministries">
+<meta property="og:description" content="Pray, give, volunteer, or hire. Ways to support The Jesus Way Ministries.">
+<meta property="og:image" content="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Zilla+Slab:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="52" height="52"><span>The Jesus Way<small>Christian Discipleship &amp; Re-Entry Ministries</small></span></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav">Menu</button>
+<nav class="main" id="mainnav" aria-label="Main"><a href="about.html">About</a><a href="project-517.html">Project 5:17</a><a href="harbor-house.html">Harbor House</a><a href="ground-zero-ranch.html">Ground Zero Ranch</a><a href="get-involved.html" aria-current="page">Get Involved</a><a href="resources.html">Resources</a><a class="btn" href="referrals.html">Refer or Apply</a></nav>
+</div></header>
+<main>
+<section class="pagehead"><div class="wrap"><h1>Get involved</h1><p>This work depends on God's people. Here's how you can be part of it.</p></div></section><svg class="wave" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 36 C300 0 900 0 1200 36Z"/></svg>
+<section class="band"><div class="wrap">
+<div class="grid">
+<div class="card"><h3>Pray</h3><p>Pray for the men in our homes, for their families, and for open doors for new homes and the ranch. Send us your email below and we'll share prayer needs.</p></div>
+<div class="card"><h3>Hire</h3><p>Own a business or manage a crew? Our men need work within 30 days of arriving. A second-chance employer can change a man's whole future.</p></div>
+<div class="card"><h3>Volunteer</h3><p>Lead or join a Bible study, mentor a man, help with rides to work and appointments, or help with repairs on the homes.</p></div>
+<div class="card"><h3>Give items</h3><p>Men often arrive with almost nothing. Work clothes and boots, bedding, toiletries, and bikes are always useful. Please call before dropping off.</p></div>
+</div>
+</div></section>
+<section class="band tint"><div class="wrap two">
+<div>
+<h2>Give</h2>
+<p>Gifts help cover rent, utilities, food, and program costs for men who are just getting on their feet.</p>
+<div class="note">The Jesus Way Ministries is a registered Iowa nonprofit but is <b>not</b> a 501(c)(3) organization, so gifts are not tax-deductible.</div>
+<p>To give, contact us at <a href="tel:+17123055831">712-305-5831</a> or <a href="mailto:thejesuswayiowa@gmail.com">thejesuswayiowa@gmail.com</a>.</p>
+</div>
+<div id="contact">
+<h2>Contact us</h2>
+<form class="f" name="contact" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="company"><input type="hidden" name="form-name" value="contact"><p class="hidden"><label>Leave this empty: <input name="company"></label></p>
+<label>Your name<input type="text" name="name" required></label>
+<div class="cols"><label>Email<input type="email" name="email" required></label><label>Phone<input type="tel" name="phone"></label></div>
+<label>I'm interested in<select name="topic"><option>Praying</option><option>Volunteering</option><option>Hiring a man</option><option>Giving</option><option>Donating items</option><option>Ground Zero Ranch</option><option>Something else</option></select></label>
+<label>Message<textarea name="message"></textarea></label>
+<button class="btn" type="submit">Send</button>
+</form>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div>
+<p class="verse">&ldquo;I am the way, the truth, and the life: no man cometh unto the Father, but by me.&rdquo; <span style="font-style:normal;font-size:15px">John 14:6</span></p>
+<p>The Jesus Way Ministries is a Christian discipleship and re-entry ministry in Le Mars, Iowa, helping men coming home from prison rebuild their lives on Christ.</p>
+</div>
+<div>
+<h3>Contact</h3>
+<ul>
+<li>Phone: <a href="tel:+17123055831">712-305-5831</a></li>
+<li>Email: <a href="mailto:thejesuswayiowa@gmail.com">thejesuswayiowa@gmail.com</a></li>
+</ul>
+</div>
+<div>
+<h3>Quick links</h3>
+<ul>
+<li><a href="referrals.html">For counselors &amp; officers</a></li>
+<li><a href="apply.html">Apply online</a></li>
+<li><a href="project-517.html">Project 5:17 housing</a></li>
+<li><a href="get-involved.html">Pray, give or volunteer</a></li>
+<li><a href="about.html#beliefs">What we believe</a></li>
+</ul>
+</div>
+<p class="legal">&copy; 2026 The Jesus Way, an Iowa nonprofit corporation. The Jesus Way Ministries is not a 501(c)(3) organization, so gifts are not tax-deductible. Residence in our homes is part of a ministry program, not a rental tenancy.</p>
+</div></footer>
+<script>
+{
+const b=document.querySelector('.menu-btn'),n=document.getElementById('mainnav');
+if(b&&n){b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)})}
+// Show/hide follow-up questions (data-show="fieldname=value" on a wrapper)
+const sync=()=>{document.querySelectorAll('[data-show]').forEach(el=>{const[k,v]=el.dataset.show.split('=');const c=document.querySelector('[name="'+k+'"]:checked');el.classList.toggle('hidden',!(c&&c.value===v))})};
+document.addEventListener('change',sync);sync();
+// Forms only submit on the live site (Netlify). Anywhere else, show a preview note instead.
+const live=/thejesuswayiowa\.com$|netlify\.app$/.test(location.hostname);
+document.querySelectorAll('form[data-netlify]').forEach(f=>f.addEventListener('submit',e=>{
+ if(live)return;e.preventDefault();
+ let m=f.querySelector('.preview-msg');if(!m){m=document.createElement('p');m.className='preview-msg';f.appendChild(m)}
+ m.textContent='Preview only: on the live website this form will be sent to The Jesus Way Ministries.';}));
+}
+</script>
+</body>
+</html>
