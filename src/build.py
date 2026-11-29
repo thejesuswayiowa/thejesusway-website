@@ -185,7 +185,7 @@ PAGES["index.html"] = ("The Jesus Way | Christian Discipleship & Re-Entry Minist
 <li>Sunday worship together at a local church</li>
 <li>House Bible study every other Thursday and a monthly one-on-one with the director</li>
 <li>A shared kitchen kept stocked through local food pantries, so no one goes hungry while looking for work</li>
-<li>A job within 30 days, a 9:30 p.m. curfew, and a sober, accountable home that everyone helps keep clean</li>
+<li>Steady work (most men find a job within about 30 days), a 9:30 p.m. curfew, and a sober, accountable home that everyone helps keep clean</li>
 </ul>
 <a class="btn" href="project-517.html">Program details</a>
 </div>
@@ -259,7 +259,7 @@ pagehead("Open now", "Project 5:17 Housing", "State-approved, Christ-centered so
 <p>Project 5:17 homes are state-approved residences. Our first calling is men coming home from prison, but our door is open to any man ready to rebuild his life. Each man gets a stable, sober place to live while he finds work, joins a church, and grows as a follower of Christ.</p>
 <div class="facts">
 <div class="fact"><b>$500</b><span>monthly program dues, or $115 weekly / $230 every two weeks</span></div>
-<div class="fact"><b>30 days</b><span>to find a job after moving in</span></div>
+<div class="fact"><b>30 days</b><span>goal for finding work. Until then, job hunting is your full-time job.</span></div>
 <div class="fact"><b>3+ months</b><span>preferred commitment, and always subject to parole or probation terms for men under supervision</span></div>
 </div>
 <p class="small">The first month's dues are normally due on arrival. The director can waive this case by case.</p>
@@ -294,7 +294,7 @@ pagehead("Open now", "Project 5:17 Housing", "State-approved, Christ-centered so
 <h2>Expectations</h2>
 <ul class="checks">
 <li>Stay sober: random drug and alcohol testing</li>
-<li>Find work within 30 days and keep it</li>
+<li>Work toward a job from day one. We expect most men to be working within 30 days. If it takes longer, that's okay as long as you're actively and seriously looking, and the director can see it. Staying without work and without real effort isn't an option.</li>
 <li>Be home by the 9:30 p.m. curfew</li>
 <li>Follow all parole or probation conditions, if you are under supervision</li>
 <li>Share your phone's location with the director if you have a smartphone</li>
@@ -596,7 +596,7 @@ pagehead("", "Get involved", "This work depends on God's people. Here's how you 
 <section class="band"><div class="wrap">
 <div class="grid">
 <div class="card"><h3>Pray</h3><p>Pray for the men in our homes, for their families, and for open doors for new homes and the ranch. Send us your email below and we'll share prayer needs.</p></div>
-<div class="card"><h3>Hire</h3><p>Own a business or manage a crew? Our men need work within 30 days of arriving. A second-chance employer can change a man's whole future.</p></div>
+<div class="card"><h3>Hire</h3><p>Own a business or manage a crew? Our men start looking for work the day they arrive. A second-chance employer can change a man's whole future.</p></div>
 <div class="card"><h3>Volunteer</h3><p>Lead or join a Bible study, mentor a man, help with rides to work and appointments, or help with repairs on the homes.</p></div>
 <div class="card"><h3>Give items</h3><p>Men often arrive with almost nothing. Work clothes and boots, bedding, toiletries, and bikes are always useful. Please call before dropping off.</p></div>
 </div>
