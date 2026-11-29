@@ -9,7 +9,7 @@ c.push(...C.masthead('Project 5:17: Residential Program Application', 'Revised N
 c.push(H2('Before you begin'));
 c.push(B('Read the **Project 5:17 Ministry Overview, House Rules, and Statement of Faith** in full, and sign its last page.'));
 c.push(B('Answer every question honestly. If a question does not apply to you, write “N/A.” Incomplete applications cannot be reviewed.'));
-c.push(B('We are not able to accept men who must register as sex offenders or who have violent charges.'));
+c.push(B('We are not able to accept men with sexual offenses. Violent charges are considered case by case, so explain any honestly below.'));
 c.push(B('Return this application and the signed acknowledgement by email to **thejesuswayiowa@gmail.com**, or have your counselor or parole officer send them. Questions: **712-305-5831**.'));
 c.push(B('Acceptance is decided by the program director. A phone interview and a background check may be part of the review, and if you are on parole or probation, your officer must approve the home as your residence.'));
 

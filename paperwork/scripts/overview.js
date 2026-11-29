@@ -38,7 +38,7 @@ c.push(N('Return both by email to thejesuswayiowa@gmail.com, or have your counse
 c.push(N('If your application moves forward, we will schedule a phone interview.'));
 c.push(N('If you are on parole or probation, your officer must approve 315 2nd Ave SE as your residence. A background check may be part of the review.'));
 c.push(P('**Who we serve:** Our first calling is men coming home from prison, including men on parole or probation who need a state-approved place to live. But our door is open to any man who is ready to rebuild his life. Every applicant is considered case by case, and acceptance is at the director’s discretion.'));
-c.push(P('**Who we are not able to accept:** men who are required to register as sex offenders, or who have violent charges. Project 5:17 is a small, personally run home. Men with severe mental health needs that require ongoing professional supervision may be better served elsewhere; please tell us about any diagnosis so we can talk honestly about fit.'));
+c.push(P('**Who we are not able to accept:** men with sexual offenses. Men with violent charges are considered case by case; please tell us about them honestly. Project 5:17 is a small, personally run home. Men with severe mental health needs that require ongoing professional supervision may be better served elsewhere; please tell us about any diagnosis so we can talk honestly about fit.'));
 c.push(P('**Before you arrive:** From the moment you are offered a spot, you must stay away from all drugs, alcohol, and any medication not prescribed to you (or with an expired prescription). Doing otherwise can cost you your spot.'));
 
 c.push(H1('5. Weekly Rhythm'));
